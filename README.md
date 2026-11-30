@@ -24,8 +24,10 @@ Most of my recent work lives in private repositories because the games are live 
 ## 🚂 LocoSprout
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.locosprout"><img src="assets/locosprout-screens.png" alt="Four LocoSprout screenshots: forest, snow and town levels and the daily challenge" width="90%"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.locosprout"><img src="assets/locosprout-screens.png" alt="Four LocoSprout screenshots: forest, snow and night town levels and the daily challenge" width="90%"></a>
 </p>
+
+<img src="assets/locosprout-play.gif" alt="A LocoSprout level being solved: trains leave the board one by one" width="250" align="right">
 
 A train puzzle on Google Play that I made on my own, from design to release.
 
@@ -48,11 +50,21 @@ G001  15 trains, 0.6 s
   solution     A B D F J M L O K I H E G C N
 ```
 
+## 🪐 Orbitfall
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.orbitfall.game"><img src="assets/orbitfall-screens.png" alt="Four Orbitfall screenshots: battle, upgrade choice, home screen and weapon upgrades" width="90%"></a>
+</p>
+
+A planet defense game on Google Play, released in November 2026. You pick upgrades between waves and build up weapons, abilities and shields.
+
+- Firebase accounts with Firestore saves
+- Google Play Billing and AdMob
+
 ## 🎮 More shipped games
 
 | Game | Platform | My role | What it is |
 | --- | --- | --- | --- |
-| **[Orbitfall](https://play.google.com/store/apps/details?id=com.orbitfall.game)** | Google Play | Developer | Mobile space defense game with Firebase accounts, Firestore, Google Play Billing and AdMob. Released November 2026. |
 | **[Bloop](https://store.steampowered.com/app/3465050/Bloop/)** | Steam | Developer, team of 3 | Online social deduction game for 6 to 10 players, set in an underwater town. Released June 2025. |
 | **[Endless Clash](https://play.google.com/store/apps/details?id=com.brnmetaverse.endlessclash)** | Google Play | Client developer at BRN Metaverse | Turn-based strategy RPG with 10K+ downloads. |
 
