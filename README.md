@@ -13,6 +13,10 @@ Most of my recent work lives in private repositories because the games are live 
 | **[Bloop](https://store.steampowered.com/app/3465050/Bloop/)** | Steam | Developer, team of 3 | Party game for 6 to 10 players. Released June 2025. |
 | **[Endless Clash](https://play.google.com/store/apps/details?id=com.brnmetaverse.endlessclash)** | Google Play | Client developer at BRN Metaverse | Turn-based strategy RPG with 10K+ downloads. |
 
+## Code you can read
+
+- **[locosprout-level-generator](https://github.com/RecepCanSarac/locosprout-level-generator)**: the level generator and solver from LocoSprout, packaged to run from the command line without Unity. Simulated annealing search, validated by the game's own movement rule.
+
 ## Unity Asset Store
 
 Low-poly 3D environment packs, modelled in Blockbench:
