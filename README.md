@@ -16,6 +16,8 @@ Most of my recent work lives in private repositories because the games are live 
 ## Code you can read
 
 - **[locosprout-level-generator](https://github.com/RecepCanSarac/locosprout-level-generator)**: the level generator and solver from LocoSprout, packaged to run from the command line without Unity. Simulated annealing search, validated by the game's own movement rule.
+- **[bald-body](https://github.com/RecepCanSarac/bald-body)**: 2D puzzle platformer where the body comes apart and each part is controlled on its own. Team of 3, Mağara Jam 2025.
+- **[magara-jam-2023](https://github.com/RecepCanSarac/magara-jam-2023)**: 2D puzzle game with a narrator, made in four days. Team of 2, Mağara Jam 2023.
 
 ## Unity Asset Store
 
