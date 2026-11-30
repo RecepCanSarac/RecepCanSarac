@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="A LocoSprout level: colorful trains on a grid in a green forest" width="100%">
+  <img src="assets/banner-v3.jpg" alt="A LocoSprout level: colorful trains on a grid in a green forest" width="100%">
 </p>
 
 <h1 align="center">Recep Can Saraç</h1>
@@ -24,7 +24,7 @@ Most of my recent work lives in private repositories because the games are live 
 ## 🚂 LocoSprout
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.locosprout"><img src="assets/locosprout-screens.png" alt="Four LocoSprout screenshots: forest, snow and night town levels and the daily challenge" width="90%"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.locosprout"><img src="assets/locosprout-screens-v3.png" alt="Four LocoSprout screenshots: forest, snow and night town levels and the daily challenge" width="90%"></a>
 </p>
 
 <img src="assets/locosprout-play.gif" alt="A LocoSprout level being solved: trains leave the board one by one" width="250" align="right">
