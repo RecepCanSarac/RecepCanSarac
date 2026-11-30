@@ -56,7 +56,7 @@ G001  15 trains, 0.6 s
   <a href="https://play.google.com/store/apps/details?id=com.orbitfall.game"><img src="assets/orbitfall-screens.png" alt="Four Orbitfall screenshots: battle, upgrade choice, home screen and weapon upgrades" width="90%"></a>
 </p>
 
-A planet defense game on Google Play, released in November 2026. You pick upgrades between waves and build up weapons, abilities and shields.
+A planet defense game on Google Play that I made on my own, released in November 2026. You pick upgrades between waves and build up weapons, abilities and shields.
 
 - Firebase accounts with Firestore saves
 - Google Play Billing and AdMob
